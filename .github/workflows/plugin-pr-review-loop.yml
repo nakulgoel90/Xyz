@@ -91,7 +91,7 @@ jobs:
         run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Download findings
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: findings-${{ needs.triage.outputs.pr_number }}
           path: /tmp
@@ -223,7 +223,7 @@ jobs:
 
       - name: Download fix patch
         id: patch
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         continue-on-error: true
         with:
           name: fix-patch-${{ needs.triage.outputs.pr_number }}
