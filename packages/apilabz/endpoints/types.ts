@@ -36,7 +36,9 @@ export type IbanValidateInput = z.infer<typeof IbanValidateInputSchema>;
 export const ApiLabzOperationResponseSchema = z.object({
 	success: z.boolean().optional(),
 	message: z.string().optional(),
+	// Provider-defined payload shape varies by operation; preserve as unknown.
 	data: z.unknown().optional(),
+	// Provider-defined error payload shape varies by operation; preserve as unknown.
 	errors: z.unknown().optional(),
 });
 

@@ -19,6 +19,9 @@ const APILABZ_RATE_LIMIT_CONFIG: RateLimitConfig = {
 
 type ApiLabzMethod = 'GET' | 'POST' | 'PUT' | 'DELETE' | 'PATCH';
 
+/**
+ * Executes an authenticated request against the API Labz HTTP API.
+ */
 export async function makeApiLabzRequest<T>(
 	endpoint: string,
 	apiKey: string,

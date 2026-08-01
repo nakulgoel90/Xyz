@@ -2,6 +2,9 @@ import type { ApiLabzEndpoints } from '..';
 import { executeApiLabzOperation } from './shared';
 import { ApiLabzEndpointInputSchemas } from './types';
 
+/**
+ * Runs AI-assisted Trello search through API Labz.
+ */
 export const search: ApiLabzEndpoints['trelloAiSearchEngine'] = async (
 	ctx,
 	input,
